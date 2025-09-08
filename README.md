@@ -13,9 +13,10 @@ A “Magic Eraser” built with Python, OpenCV, and MediaPipe that lets you remo
 - Start erasing parts of the video while enjoying cool **particle + lightning effects**.
 
 ---
-<img width="796" height="636" alt="Image" src="https://github.com/user-attachments/assets/32537e5f-5d59-4c78-a549-9b80a62acb07" />
 
 <img width="794" height="641" alt="Image" src="https://github.com/user-attachments/assets/3b952ad8-3af8-42a8-964a-6d561c13b929" />
+
+<img width="796" height="636" alt="Image" src="https://github.com/user-attachments/assets/32537e5f-5d59-4c78-a549-9b80a62acb07" />
 
 ---
 
